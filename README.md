@@ -1,0 +1,2 @@
+# squosh
+Convert image 
